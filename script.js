@@ -459,11 +459,21 @@ function initAboutDeck() {
   const dots = [...deck.querySelectorAll("[data-rc-go]")];
   if (!track || !cards.length) return;
 
+  // 卡片永遠照 400×500（4:5）的版面畫，螢幕窄時整張等比例縮小，不會變形或被切掉
+  const fit = () => {
+    const avail = Math.min((track.clientWidth || window.innerWidth) * 0.86, 400);
+    const s = Math.min(1, avail / 400);
+    cards.forEach((c) => (c.style.zoom = s < 1 ? s.toFixed(3) : ""));
+  };
+  fit();
+  window.addEventListener("resize", fit);
+
   const current = () => {
     const mid = track.scrollLeft + track.clientWidth / 2;
     let best = 0;
     cards.forEach((c, i) => {
-      if (Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid) < Math.abs(cards[best].offsetLeft + cards[best].offsetWidth / 2 - mid)) best = i;
+      const center = (el) => el.offsetLeft + el.getBoundingClientRect().width / 2;
+      if (Math.abs(center(c) - mid) < Math.abs(center(cards[best]) - mid)) best = i;
     });
     return best;
   };
@@ -471,7 +481,8 @@ function initAboutDeck() {
   dots.forEach((b) =>
     b.addEventListener("click", () => {
       const c = cards[+b.dataset.rcGo];
-      track.scrollTo({ left: c.offsetLeft - (track.clientWidth - c.offsetWidth) / 2, behavior: "smooth" });
+      const w = c.getBoundingClientRect().width;
+      track.scrollTo({ left: c.offsetLeft - (track.clientWidth - w) / 2, behavior: "smooth" });
     })
   );
   let t = 0;

@@ -35,8 +35,46 @@ function myFooter() {
   document.body.appendChild(foot);
 }
 
+// 手機版：Sinasera 旁邊的三條線，點了從右邊滑出選單
+function myDrawer() {
+  const mast = document.querySelector(".ed-mast");
+  const btn = mast && mast.querySelector(".ed-toggle");
+  if (!btn) return;
+  const links = [...mast.querySelectorAll(".ed-nav a")]
+    .map((a) => `<a href="${a.getAttribute("href")}"${a.hasAttribute("aria-current") ? ' aria-current="page"' : ""}>${a.textContent}</a>`)
+    .join("");
+  const logo = mast.querySelector(".ed-logo");
+  const icons = MY_SOCIAL.filter((s) => s.url)
+    .map((s) => `<a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.name}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${s.path}"/></svg></a>`)
+    .join("");
+  const shade = document.createElement("div");
+  shade.className = "ed-shade";
+  const drawer = document.createElement("nav");
+  drawer.className = "ed-drawer";
+  drawer.setAttribute("aria-label", "Menu");
+  drawer.innerHTML = `
+    <div class="ed-drawer-head">
+      <a class="ed-logo" href="${logo ? logo.getAttribute("href") : "index.html"}"><span>Sinasera</span></a>
+      <button type="button" class="ed-drawer-close" aria-label="關閉選單">✕</button>
+    </div>
+    <p class="ed-motto">環境 × 運動 × 自我成長</p>
+    <div class="ed-drawer-links">${links}</div>
+    <a class="ed-drawer-book" href="https://calendar.google.com/calendar/appointments/AcZssZ0oCu40POqwGUMUz94fTjvfkJdyfQg1u8xxkro=?gv=true" target="_blank" rel="noopener">Time Booking</a>
+    <div class="ed-social">${icons}</div>`;
+  document.body.append(shade, drawer);
+  const set = (open) => {
+    document.body.classList.toggle("ed-menu-open", open);
+    btn.setAttribute("aria-expanded", String(open));
+  };
+  btn.addEventListener("click", () => set(!document.body.classList.contains("ed-menu-open")));
+  shade.addEventListener("click", () => set(false));
+  drawer.querySelector(".ed-drawer-close").addEventListener("click", () => set(false));
+  document.addEventListener("keydown", (e) => e.key === "Escape" && set(false));
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   myFooter();
+  myDrawer();
   document.querySelectorAll(".ed-mast .ed-social").forEach((box) => {
     box.innerHTML = MY_SOCIAL.filter((s) => s.url)
       .map((s) => `<a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.name}" title="${s.name}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${s.path}"/></svg></a>`)

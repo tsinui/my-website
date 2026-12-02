@@ -6433,3 +6433,20 @@ html, body { background: #fff; }
 @media (max-width: 800px) {
   .rc-card, .about-page .rc-card { flex-basis: 86vw; width: 86vw; max-width: 400px; }
 }
+
+/* ===== 手機版修正 ===== */
+@media (max-width: 800px) {
+  /* 認識我：首頁和 About 都是左右滑，卡片固定 400×500 再等比例縮小 */
+  .rc-card, .about-page .rc-card { flex: 0 0 400px; flex-basis: 400px; width: 400px; max-width: none; }
+  .rc-viewport, .about-page .rc-viewport { flex-direction: row; flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; align-items: flex-start; scroll-snap-type: x mandatory; padding: 6px 7vw 18px; gap: 14px; }
+  .about-page .rc-dots, .rc-dots { display: flex !important; }
+  /* Stories：右邊清單不要被高度限制，避免壓到下一章 */
+  .home-ed .home-writing-list { max-height: none; height: auto; }
+  .home-ed .ws-deck { height: 380px; }
+  /* 經歷：時間和標籤同一行，內容用整個寬度 */
+  .ab-role { grid-template-columns: 1fr; gap: 8px; }
+  .ab-role-side { flex-direction: row; align-items: center; gap: 10px; padding-top: 0; }
+}
+@media (max-width: 800px) {
+  .rc-viewport, .about-page .rc-viewport { padding: 6px 7% 18px; scroll-padding: 0 7%; }
+}

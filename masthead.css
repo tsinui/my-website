@@ -42,3 +42,35 @@ body { background: #fff !important; }
 .ed-foot-note { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 0 0 26px; font-size: 0.75rem; color: #8a8a86; }
 .ed-foot-note a { color: inherit; }
 @media (max-width: 700px) { .ed-foot-in { flex-direction: column; align-items: flex-start; } .ed-foot-nav { flex-wrap: wrap; gap: 16px; } }
+@media (max-width: 700px) {
+  .ed-nav { gap: 0; justify-content: space-between; overflow: visible; }
+  .ed-nav a { font-size: 0.82rem; }
+}
+/* ===== 手機版側邊選單 ===== */
+.ed-toggle { display: none !important; width: 40px; height: 40px; margin-left: auto; padding: 10px 8px; border: 0; background: none; cursor: pointer; flex-direction: column; justify-content: space-between; }
+.ed-toggle span { display: block; height: 2px; border-radius: 2px; background: var(--m-dark); transition: transform 0.25s, opacity 0.2s; }
+.nav-drawer, .nav-backdrop { display: none !important; }
+.ed-shade { position: fixed; inset: 0; z-index: 998; background: rgba(19,30,33,0.4); opacity: 0; pointer-events: none; transition: opacity 0.25s; }
+.ed-drawer {
+  position: fixed; top: 0; right: 0; bottom: 0; z-index: 999; width: min(300px, 82vw);
+  background: #fff; box-shadow: -10px 0 30px rgba(0,0,0,0.15); padding: 18px 22px 28px;
+  display: flex; flex-direction: column; gap: 14px; transform: translateX(105%); transition: transform 0.28s ease;
+  font-family: "Noto Sans TC", system-ui, sans-serif; overflow-y: auto;
+}
+.ed-menu-open .ed-shade { opacity: 1; pointer-events: auto; }
+.ed-menu-open .ed-drawer { transform: none; }
+.ed-menu-open { overflow: hidden; }
+.ed-drawer-head { display: flex; align-items: center; justify-content: space-between; }
+.ed-drawer-close { width: 36px; height: 36px; border: 0; background: none; font-size: 1.2rem; cursor: pointer; color: var(--m-dark); }
+.ed-drawer .ed-motto { display: block !important; margin: 0; }
+.ed-drawer-links { display: flex; flex-direction: column; border-top: 1px solid #e3e1dc; margin-top: 6px; }
+.ed-drawer-links a { padding: 14px 2px; border-bottom: 1px solid #e3e1dc; font-size: 1.05rem; font-weight: 700; color: var(--m-dark); text-decoration: none; }
+.ed-drawer-links a[aria-current="page"] { color: var(--m-teal); box-shadow: inset 4px 0 0 var(--m-yellow); padding-left: 12px; }
+.ed-drawer-book { align-self: flex-start; margin-top: 6px; padding: 9px 18px; border-radius: 999px; background: var(--m-yellow); color: var(--m-dark); font-weight: 700; font-size: 0.9rem; text-decoration: none; }
+.ed-drawer .ed-social { display: flex; gap: 6px; margin-top: auto; }
+@media (max-width: 700px) {
+  .ed-toggle { display: flex !important; }
+  .ed-mast .ed-nav { display: none; }
+  .ed-mast-actions { display: none !important; }
+  .ed-mast-top { padding: 14px 0 12px; border-bottom: 1px solid #e3e1dc; }
+}
