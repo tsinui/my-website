@@ -1,42 +1,213 @@
-[
-  {
-    "sport": "Baseball",
-    "items": [
-      {
-        "type": "dashboard",
-        "id": "baseball-2019",
-        "title": "Washington Nationals 2019 Batting Dashboard",
-        "description": "The 0.1% Comeback: Data Analysis on Batting Strategies behind Nationals' Championship Season",
-        "url": "portfolio/baseball/index.html",
-        "date": "2024"
-      }
-    ]
-  },
-  {
-    "sport": "Basketball",
-    "items": [
-      {
-        "type": "article",
-        "id": "ntu-beast-ucla-offense",
-        "title": "臺大獸昆7號戰術UCLA進攻",
-        "description": "戰術拆解與進攻結構分析",
-        "url": "portfolio/basketball/ntu-beast-ucla-offense.html",
-        "date": "2024"
-      }
-    ]
-  },
-  {
-    "sport": "好用的小工具",
-    "items": [
-      {
-        "type": "tool",
-        "id": "productivity",
-        "title": "自學紀錄工具",
-        "description": "記錄每天的學習時數、專注計時與反思。目前先典藏起來，暫時沒有在更新。",
-        "url": "productivity.html",
-        "date": "Archive",
-        "archived": true
-      }
-    ]
-  }
-]
+{
+  "headline": "Portfolio",
+  "intro": "",
+  "categories": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "systems",
+      "label": "Land & Systems"
+    },
+    {
+      "id": "sports",
+      "label": "Sports Analytics"
+    },
+    {
+      "id": "archive",
+      "label": "Archive"
+    }
+  ],
+  "showcase": [
+    {
+      "id": "taiwan-crop",
+      "featured": true,
+      "category": "systems",
+      "layout": "embed",
+      "accent": "#d95f2e",
+      "navLabel": "Taiwan Rice Climate Risk",
+      "angle": "Interactive Cards",
+      "angleEn": "Featured",
+      "title": "Taiwan Rice Climate Risk",
+      "subtitle": "臺灣稻作氣候風險分析",
+      "lead": "Risk cards, planting calendars, and crop insurance claim records for rice farmers in Taiwan under 2041–2060 climate projections.",
+      "points": [
+        {
+          "label": "Projection",
+          "text": "SSP585 climate scenario (2041–2060) township-level yield risk"
+        },
+        {
+          "label": "Calendar",
+          "text": "First & second crop planting calendars across Taiwan"
+        },
+        {
+          "label": "Insurance",
+          "text": "Historical agricultural insurance claim records"
+        }
+      ],
+      "embed": {
+        "src": "https://tsinui.github.io/taiwan-crop/risk_cards.html?embed=1&y0=2041&y1=2060&ssp=ssp585&rule=full",
+        "title": "臺灣稻作氣候風險分析 互動圖卡",
+        "height": 700,
+        "maxWidth": 560,
+        "hint": "Swipe or tap directly inside the interactive cards above"
+      },
+      "tags": [
+        "Climate risk",
+        "Crop insurance",
+        "GIS"
+      ],
+      "date": "2026",
+      "url": "https://tsinui.github.io/taiwan-crop/",
+      "cta": "Open full app"
+    },
+    {
+      "id": "research-map",
+      "category": "systems",
+      "layout": "atlas",
+      "accent": "#1f6f78",
+      "navLabel": "Herman's Research Map",
+      "angle": "Land & Water · Story Map",
+      "angleEn": "Featured",
+      "title": "Herman's Research Map",
+      "subtitle": "駐足於土地與水的交界、環境與發展的故事裡",
+      "statusLabel": "Ongoing",
+      "paragraphs": [
+        "這是一張我持續在新增的<strong>土地與水管理知識地圖</strong>。每當我在論文、課程或田野資料裡讀到一個值得記下的地方——荷蘭泥炭地的減碳與酪農拉扯、摩洛哥乾旱下放大的用水不平等、柬埔寨洞里薩湖的漁權圈地——我就把它釘在衛星影像上，整理成讀得懂的故事。",
+        "整合衛星影像與 10 公尺地表覆蓋圖層，可依灌溉農業、水資源系統、土地退化、糧食安全與能源轉型五大主題篩選瀏覽。"
+      ],
+      "image": "portfolio/thumbs/research-map-taiwan.jpg",
+      "dataSource": "map-data/research.json",
+      "tags": [
+        "Story map",
+        "Land & Water",
+        "Satellite imagery"
+      ],
+      "date": "2026 · Ongoing",
+      "url": "map.html",
+      "cta": "Open story map"
+    },
+    {
+      "id": "baseball-2019",
+      "category": "sports",
+      "layout": "concept",
+      "accent": "#ab0003",
+      "navLabel": "The 0.1% Comeback",
+      "angle": "Sports Analytics · Dashboard",
+      "angleEn": "Baseball",
+      "metric": "0.1%",
+      "metricSub": "19–31 → World Series Champions",
+      "title": "The 0.1% Comeback from Batting Strategies",
+      "subtitle": "用逐球數據拆解 2019 國民隊逆襲奪冠的打擊策略",
+      "lead": "Tracing how the 2019 Washington Nationals adjusted controllable batting decisions—spray direction, high-leverage plate discipline, and breaking-ball adaptation—on their run from 19–31 to World Series champions.",
+      "pillars": [
+        {
+          "num": "01",
+          "title": "Spray Direction Optimization",
+          "body": "Restored ability to drive the ball to all fields, lifting run expectancy from opposite-field hard hits in the postseason."
+        },
+        {
+          "num": "02",
+          "title": "Plate Discipline under Pressure",
+          "body": "Tracked temporal shifts in high-leverage counts (2–2, 3–1) to see how swing selection evolved across the season."
+        },
+        {
+          "num": "03",
+          "title": "Breaking-Ball Adaptation",
+          "body": "Used pitch-by-pitch MLB Statcast data to measure steady wOBA gains against horizontal breaking balls like sliders."
+        }
+      ],
+      "recognition": "Best Term Project, Spatial-Temporal Data Visualization · NTU Geography (2024)",
+      "image": "portfolio/thumbs/baseball-2019.jpg",
+      "imageCaption": "Statcast Batted Ball Spray Chart",
+      "tags": [
+        "Baseball",
+        "Statcast",
+        "Spatial-Temporal Viz"
+      ],
+      "date": "2024",
+      "url": "portfolio/baseball/index.html",
+      "cta": "Launch dashboard"
+    },
+    {
+      "id": "taiwan-ai-fcm",
+      "category": "systems",
+      "layout": "method",
+      "accent": "#2f5d47",
+      "navLabel": "Mapping Dynamics in AI Supply Chain",
+      "angle": "AI Supply Chain · Early Prototype",
+      "angleEn": "AI Supply Chain",
+      "title": "Mapping Dynamics in AI Supply Chain",
+      "subtitle": "用模糊認知圖模擬 AI 產業鏈連動關係",
+      "lead": "An early, unvalidated prototype applying Fuzzy Cognitive Maps (FCM) to simulate how shocks might propagate across the Taiwan–US AI supply chain.",
+      "image": "portfolio/thumbs/taiwan-ai-fcm.jpg",
+      "imageCaption": "Energy → Chips → Infrastructure → Models → Applications (Unvalidated prototype)",
+      "scenarioExample": {
+        "label": "Sample Shock Run",
+        "inputs": [
+          "GPU −40%",
+          "ASIC +30%"
+        ],
+        "outputs": [
+          "伺服器組裝 −17%",
+          "晶圓代工 −8%",
+          "散熱冷卻 −8%"
+        ]
+      },
+      "blocks": [
+        {
+          "kicker": "Method · Why FCM",
+          "title": "Bringing ecological systems modeling to supply chains",
+          "body": "Instead of drawing a static diagram, a Fuzzy Cognitive Map encodes weighted causal links and feedback loops so you can test how shocks ripple across layers."
+        },
+        {
+          "kicker": "Status · Early Prototype",
+          "title": "Experimental & not yet empirically validated",
+          "body": "This is a first-version exploratory tool—edge weights are conceptual rather than calibrated against empirical industry data, built to spark scenario thinking."
+        }
+      ],
+      "tags": [
+        "Fuzzy Cognitive Map",
+        "Prototype",
+        "Systems thinking"
+      ],
+      "date": "2026",
+      "url": "https://tsinui.github.io/taiwan-ai-fcm/",
+      "cta": "Try scenario simulator"
+    }
+  ],
+  "more": [
+    {
+      "id": "ntu-beast-ucla-offense",
+      "category": "sports",
+      "type": "article",
+      "label": "Basketball · Tactics",
+      "title": "臺大獸昆 7 號戰術 UCLA 進攻",
+      "description": "從場上站位、掩護時機到進攻選擇，拆解校隊常用戰術的進攻結構。",
+      "tags": [
+        "Basketball",
+        "Tactics"
+      ],
+      "date": "2024",
+      "url": "portfolio/basketball/ntu-beast-ucla-offense.html",
+      "cta": "Read analysis"
+    },
+    {
+      "id": "productivity",
+      "category": "archive",
+      "type": "tool",
+      "label": "Archive · Tool",
+      "title": "自學紀錄工具",
+      "description": "早期做來記錄每天學習時數、專注計時與反思的小工具。目前已先典藏，暫無更新。",
+      "tags": [
+        "Archive",
+        "Tool"
+      ],
+      "date": "Archive",
+      "archived": true,
+      "url": "productivity.html",
+      "cta": "Open tool"
+    }
+  ]
+}

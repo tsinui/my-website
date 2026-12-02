@@ -5,25 +5,57 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Washington Nationals 2019 batting dashboard for The Sinasera."
+      content="Washington Nationals 2019 batting dashboard for Sinasera."
     />
-    <title>Washington Nationals 2019 Batting Dashboard | The Sinasera</title>
+    <title>Washington Nationals 2019 Batting Dashboard | Sinasera</title>
     <link rel="stylesheet" href="./styles.css" />
     <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
     <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
     <script defer src="./app.js"></script>
+      <link rel="stylesheet" href="../../masthead.css?v=6" />
+    <script defer src="../../masthead.js?v=6"></script>
   </head>
   <body>
     <div class="page-shell">
-      <header class="page-brandbar">
-        <a class="page-brand" href="../../index.html" aria-label="The Sinasera home">
-          <span class="brand-prefix">the</span>
-          <span class="brand-name">sinasera</span>
-        </a>
-      </header>
+      <header class="ed-mast">
+      <div class="ed-mast-top">
+        <a class="ed-logo" href="../../index.html" aria-label="Sinasera home"><span>Sinasera</span></a>
+        <span class="ed-motto">環境 × 運動 × 自我成長</span>
+        <div class="ed-mast-actions">
+          <!-- 預約按鈕（Google 日曆預約） -->
+          <div class="hero-book-wrap">
+            <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet" />
+            <script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
+            <script>
+              (function () {
+                var target = document.currentScript;
+                window.addEventListener("load", function () {
+                  calendar.schedulingButton.load({
+                    url: "https://calendar.google.com/calendar/appointments/AcZssZ0oCu40POqwGUMUz94fTjvfkJdyfQg1u8xxkro=?gv=true",
+                    color: "#FFCD00",
+                    label: "Time Booking",
+                    target,
+                  });
+                });
+              })();
+            </script>
+          </div>
+          <div class="ed-social" aria-label="Social links"></div>
+        </div>
+        <button class="nav-toggle ed-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="nav-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="ed-nav" aria-label="Primary">
+        <a href="../../portfolio.html" aria-current="page">Projects</a>
+        <a href="../../articles/index.html">Writing</a>
+        <a href="../../map.html">Research Map</a>
+        <a href="../../about.html">About</a>
+      </nav>
+    </header>
       <header class="hero">
         <div class="hero-copy">
-          <p class="eyebrow"><a href="../../portfolio.html">Portfolio</a> / Baseball analysis</p>
+          <p class="eyebrow"><a href="../../portfolio.html">Projects</a> / Baseball analysis</p>
           <h1>Washington Nationals 2019 Batting Dashboard</h1>
           <p class="hero-tagline">
             The 0.1% Comeback: Data Analysis on Batting Strategies behind Nationals' Championship Season

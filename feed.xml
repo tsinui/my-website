@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>The Sinasera</title>
+    <title>Sinasera</title>
     <link>https://tsinui.github.io</link>
     <description>Writing by Herman — geographer, thinker, storyteller.</description>
     <language>zh-TW</language>
     <atom:link href="https://tsinui.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 28 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 05 Nov 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>之後再帶我去看下一片森林吧</title>
+      <link>https://tsinui.github.io/articles/jason-mongolia-forest.html</link>
+      <guid>https://tsinui.github.io/articles/jason-mongolia-forest.html</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <description>在森林裡面看到神木的時候總覺得自己很渺小，會體悟到歷史中的洪流感。</description>
+    </item>
 
     <item>
       <title>Next Stop: Wageningen.</title>

@@ -3,47 +3,65 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Next Stop: Wageningen. | The Sinasera</title>
+    <title>Next Stop: Wageningen. | Sinasera</title>
     <meta
       name="description"
       content="Next Stop: Wageningen, published on 2026-02-15."
     />
-    <link rel="stylesheet" href="../styles.css" />
-    <script defer src="../script.js"></script>
+    <link rel="stylesheet" href="../styles.css?v=h15" />
+    <script defer src="../script.js?v=h15"></script>
+      <link rel="stylesheet" href="../masthead.css?v=6" />
+    <script defer src="../masthead.js?v=6"></script>
   </head>
   <body>
     <div class="page-shell">
       <div class="ambient ambient-left"></div>
       <div class="ambient ambient-right"></div>
 
-      <header class="site-header">
-        <a class="brand" href="../index.html" aria-label="The Sinasera home">
-          <span class="brand-text brand-wordmark">
-            <span class="brand-prefix">the</span>
-            <span class="brand-name">sinasera</span>
-          </span>
-        </a>
-
-        <nav class="site-nav" aria-label="Primary">
-          <a href="../index.html">Home</a>
-          <a href="../articles/index.html">Writing</a>
-          <a href="../portfolio.html">Portfolio</a>
-          <a href="../map.html">Map</a>
-          <a href="../index.html#about">About</a>
-        </nav>
-
-        <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="nav-drawer">
+      <header class="ed-mast">
+      <div class="ed-mast-top">
+        <a class="ed-logo" href="../index.html" aria-label="Sinasera home"><span>Sinasera</span></a>
+        <span class="ed-motto">環境 × 運動 × 自我成長</span>
+        <div class="ed-mast-actions">
+          <!-- 預約按鈕（Google 日曆預約） -->
+          <div class="hero-book-wrap">
+            <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet" />
+            <script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
+            <script>
+              (function () {
+                var target = document.currentScript;
+                window.addEventListener("load", function () {
+                  calendar.schedulingButton.load({
+                    url: "https://calendar.google.com/calendar/appointments/AcZssZ0oCu40POqwGUMUz94fTjvfkJdyfQg1u8xxkro=?gv=true",
+                    color: "#FFCD00",
+                    label: "Time Booking",
+                    target,
+                  });
+                });
+              })();
+            </script>
+          </div>
+          <div class="ed-social" aria-label="Social links"></div>
+        </div>
+        <button class="nav-toggle ed-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="nav-drawer">
           <span></span><span></span><span></span>
         </button>
-      </header>
+      </div>
+      <nav class="ed-nav" aria-label="Primary">
+        <a href="../portfolio.html">Projects</a>
+        <a href="../articles/index.html" aria-current="page">Writing</a>
+        <a href="../map.html">Research Map</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </header>
 
       <div class="nav-backdrop" id="nav-backdrop"></div>
       <nav class="nav-drawer" id="nav-drawer" aria-label="Primary">
         <a href="../index.html">Home</a>
         <a href="../articles/index.html">Writing</a>
-        <a href="../portfolio.html">Portfolio</a>
+        <a href="../portfolio.html">Projects</a>
         <a href="../map.html">Map</a>
-        <a href="../index.html#about">About</a>
+        <a href="../about.html">About</a>
       </nav>
 
       <main>

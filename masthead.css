@@ -1,0 +1,44 @@
+/* Sinasera：每一頁共用的報頭（Portfolio、Writing、Map、文章、棒球 dashboard 都載入這支） */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Noto+Serif+TC:wght@500;700&display=swap");
+:root { --m-teal: #00828E; --m-yellow: #FFCD00; --m-dark: #131E21; }
+body { background: #fff !important; }
+.ed-mast { width: min(1180px, calc(100% - 32px)); margin: 0 auto; position: relative; z-index: 20; background: #fff; box-shadow: 0 0 0 100vmax #fff; clip-path: inset(0 -100vmax); font-family: "Noto Sans TC", system-ui, sans-serif; }
+.ed-mast-top { display: flex; align-items: center; gap: 18px; padding: 18px 0 14px; }
+.ed-logo { display: inline-flex; gap: 0.25em; text-decoration: none; color: var(--m-dark); line-height: 1; }
+.ed-logo span { font-family: "Playfair Display", Georgia, serif; font-weight: 700; font-size: 1.6rem; letter-spacing: -0.01em; }
+.ed-motto { font-family: "Noto Serif TC", serif; font-weight: 500; font-size: 0.86rem; color: #5a6266; letter-spacing: 0.12em; }
+.ed-mast-actions { margin-left: auto; display: flex; align-items: center; gap: 14px; }
+.ed-mast-actions .hero-book-wrap { margin: 0; }
+.ed-social { display: flex; align-items: center; gap: 4px; }
+.ed-social a { display: inline-flex; width: 32px; height: 32px; align-items: center; justify-content: center; border-radius: 50%; color: var(--m-dark); transition: background 0.15s, color 0.15s; }
+.ed-social a:hover { background: var(--m-teal); color: #fff; }
+.ed-social svg { width: 17px; height: 17px; fill: currentColor; }
+.ed-toggle { display: none !important; }
+.ed-nav { display: flex; justify-content: center; gap: clamp(22px, 6vw, 72px); border-top: 1px solid #e3e1dc; border-bottom: 1px solid #e3e1dc; padding: 12px 0; }
+.ed-nav a { font-family: "Noto Sans TC", system-ui, sans-serif; font-size: 0.92rem; font-weight: 700; color: var(--m-dark); text-decoration: none; position: relative; white-space: nowrap; }
+.ed-nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -13px; height: 3px; background: var(--m-yellow); transform: scaleX(0); transition: transform 0.2s; }
+.ed-nav a:hover::after, .ed-nav a[aria-current="page"]::after { transform: scaleX(1); }
+.ed-nav a[aria-current="page"] { color: var(--m-teal); }
+@media (max-width: 700px) {
+  .ed-motto, .ed-mast-actions .hero-book-wrap { display: none; }
+  .ed-logo span { font-size: 1.35rem; }
+  .ed-nav { gap: 20px; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; }
+}
+/* 不管哪一頁，報頭尺寸都一樣 */
+.ed-mast, .ed-mast * { box-sizing: border-box; }
+.ed-mast { line-height: 1.5; }
+.ed-mast .ed-nav { padding: 12px 0; line-height: 1.5; }
+.ed-mast .ed-nav a { line-height: 1.5; }
+.page-shell:has(> .ed-mast) { padding-top: 0 !important; }
+/* 共用頁尾 */
+.ed-foot { margin-top: 64px; border-top: 1px solid #e3e1dc; background: #fff; font-family: "Noto Sans TC", system-ui, sans-serif; }
+.ed-foot-in { width: min(1180px, calc(100% - 32px)); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; padding: 28px 0 14px; }
+.ed-foot-brand { display: flex; align-items: center; gap: 14px; }
+.ed-foot .ed-logo span { font-size: 1.3rem; }
+.ed-foot-nav { display: flex; gap: 26px; }
+.ed-foot-nav a { font-size: 0.88rem; font-weight: 700; color: var(--m-dark); text-decoration: none; }
+.ed-foot-nav a:hover { color: var(--m-teal); }
+.ed-foot .ed-social { display: flex; gap: 4px; }
+.ed-foot-note { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 0 0 26px; font-size: 0.75rem; color: #8a8a86; }
+.ed-foot-note a { color: inherit; }
+@media (max-width: 700px) { .ed-foot-in { flex-direction: column; align-items: flex-start; } .ed-foot-nav { flex-wrap: wrap; gap: 16px; } }

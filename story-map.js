@@ -1,4 +1,4 @@
-/* The Sinasera — Research story map（map.html）
+/* My Sinasera — Research story map（map.html）
  * 底圖：MapLibre GL JS（開源）。預設是衛星影像（EOX Sentinel-2 cloudless），
  *       可以切換成土地使用圖（Esri | Impact Observatory 10 m Land Cover，農地特別標出來）。
  *       另外用 OpenFreeMap（OpenStreetMap 資料）畫河流、國界和地名，AWS Open Data 高程做山影。全部不需要帳號或 API key。

@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Sinasera</title>
+    <meta
+      name="description"
+      content="About Herman Ho: geographer, MSc International Land &amp; Water Management at Wageningen University."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Roboto+Condensed:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=h15" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+    <script defer src="script.js?v=h15"></script>
+      <link rel="stylesheet" href="masthead.css?v=6" />
+    <script defer src="masthead.js?v=6"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="ambient ambient-left"></div>
+      <div class="ambient ambient-right"></div>
+
+      <header class="ed-mast">
+      <div class="ed-mast-top">
+        <a class="ed-logo" href="index.html" aria-label="Sinasera home"><span>Sinasera</span></a>
+        <span class="ed-motto">環境 × 運動 × 自我成長</span>
+        <div class="ed-mast-actions">
+          <!-- 預約按鈕（Google 日曆預約） -->
+          <div class="hero-book-wrap">
+            <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet" />
+            <script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
+            <script>
+              (function () {
+                var target = document.currentScript;
+                window.addEventListener("load", function () {
+                  calendar.schedulingButton.load({
+                    url: "https://calendar.google.com/calendar/appointments/AcZssZ0oCu40POqwGUMUz94fTjvfkJdyfQg1u8xxkro=?gv=true",
+                    color: "#FFCD00",
+                    label: "Time Booking",
+                    target,
+                  });
+                });
+              })();
+            </script>
+          </div>
+          <div class="ed-social" aria-label="Social links"></div>
+        </div>
+        <button class="nav-toggle ed-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="nav-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="ed-nav" aria-label="Primary">
+        <a href="portfolio.html">Projects</a>
+        <a href="articles/index.html">Writing</a>
+        <a href="map.html">Research Map</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+    </header>
+
+      <div class="nav-backdrop" id="nav-backdrop"></div>
+      <nav class="nav-drawer" id="nav-drawer" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="articles/index.html">Writing</a>
+        <a href="portfolio.html" aria-current="page">Projects</a>
+        <a href="map.html">Map</a>
+        <a href="about.html">About</a>
+      </nav>
+
+      <main class="pf about-page">
+        <header class="pf-head">
+          <p class="pf-eyebrow">About</p>
+          <h1>Herman Ho</h1>
+        </header>
+        <div data-about-cards></div>
+
+        <section class="ab-intro">
+          <p>I'm a geographer trained in GIS and spatial analysis, now pursuing an MSc in International Land and Water Management at Wageningen University, specializing in Sustainable Land Management.</p>
+          <p>My work focuses on <b>resource distribution gaps</b> and uneven development across agri-food systems. I'm curious about where social-ecological systems meet behavioral economics: how incentives such as insurance and subsidies shape cooperation among people who share land and water.</p>
+        </section>
+
+        <section class="ab-sec">
+          <h2>Experience</h2>
+          <article class="ab-role">
+            <div class="ab-role-side">
+              <span class="ab-when">Mar 2026 – Jul 2026</span>
+              <span class="ab-kind">Internship</span>
+            </div>
+            <div class="ab-role-main">
+              <h3>Policy Research Intern</h3>
+              <p class="ab-org">Agricultural Technology Research Institute (ATRI) · Taipei</p>
+              <details class="ab-more">
+                <summary><span class="ab-key">Analyzed how climate risk and rice income insurance shape farmers' risk exposure in Taiwan, using <mark>spatial hotspot analysis</mark> to map where yield losses persisted across four rice seasons.</span> <span class="ab-plus" aria-label="Show 2 more">+2</span></summary>
+                
+                <ol class="ab-points">
+                  <li>Identified that insurance payouts based on township averages, and subsidies that vary by county, can leave tenant farmers under-protected when their own fields are damaged.</li>
+                  <li>Assessed risk for Taiwan's rice croplands, combining historical yields with projected heat, drought and heavy rain to 2040, to flag where production should be protected and where farmers may need to shift crops.</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+          <article class="ab-role">
+            <div class="ab-role-side">
+              <span class="ab-when">May 2024 – Jul 2026</span>
+              <span class="ab-kind">Research</span>
+            </div>
+            <div class="ab-role-main">
+              <h3>Research Project Assistant</h3>
+              <p class="ab-org">Sustainable Land–Water Systems Lab, NTU</p>
+              <details class="ab-more">
+                <summary><span class="ab-key">Analyzed <mark>socio-economic and food supply data</mark> across 149 countries to trace how urbanization and economic growth shape access to protein; first-author manuscript under review at a <mark>Q1 journal</mark>.</span> <span class="ab-plus" aria-label="Show 4 more">+4</span></summary>
+                <p class="ab-note">Supervised by Dr. Wei Weng · full-time Nov 2025 – Jan 2026</p>
+                <ol class="ab-points">
+                  <li>Applied the SIAMESE model to downscale global 1.5°C scenarios (GCAM, MESSAGE, REMIND) to Taiwan, balancing energy use, investment and long-term welfare to estimate a phase-down timeline for gas power.</li>
+                  <li>Conducted fieldwork in Mongolia's grassland steppe for a reforestation project, collecting data on vegetation, tree height, biodiversity, water and soil.</li>
+                  <li>Presented research at the Global Land Programme Asia Conference (Oct 2025), the East Asian Regional Conference in Alternative Geography (Jan 2025) and a workshop at the University of Tokyo (Jun 2026).</li>
+                  <li>Managed finance and accounting for research projects funded by Taiwan's Ministry of Education and National Science and Technology Council, coordinating across lab members.</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+          <article class="ab-role">
+            <div class="ab-role-side">
+              <span class="ab-when">Feb 2025 – Jun 2025</span>
+              <span class="ab-kind">Policy</span>
+            </div>
+            <div class="ab-role-main">
+              <h3>Policy Research Assistant</h3>
+              <p class="ab-org">Department of Information Technology, Taipei City Government</p>
+              <details class="ab-more">
+                <summary><span class="ab-key">Developed and presented <mark>15 evidence-based policy recommendations</mark> on improving access to Taipei City open data to commissioners and municipal policy decision-makers.</span> <span class="ab-plus" aria-label="Show 1 more">+1</span></summary>
+                
+                <ol class="ab-points">
+                  <li>Designed and conducted interviews with <mark>9 NGOs</mark> and synthesized user experiences of the Taipei City Open Data Platform to identify key access barriers.</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+          <article class="ab-role">
+            <div class="ab-role-side">
+              <span class="ab-when">Sep 2022 – Jan 2024</span>
+              <span class="ab-kind">Teaching</span>
+            </div>
+            <div class="ab-role-main">
+              <h3>Teaching Assistant</h3>
+              <p class="ab-org">National Taiwan University</p>
+              <details class="ab-more">
+                <summary><span class="ab-key">Supported 2 <mark>English-taught (EMI) courses</mark> and facilitated a life design course.</span> <span class="ab-plus" aria-label="Show 3 more">+3</span></summary>
+                
+                <ol class="ab-points">
+                  <li>Design Your Life (Fall 2022) for NTU D-School</li>
+                  <li>Environmental Changes in Amazonia (Spring 2023) for Prof. Wei Weng</li>
+                  <li>Writing for Academic Success (Fall 2023) for Prof. Graham Oliver</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+        </section>
+
+        <section class="ab-sec">
+          <h2>Education</h2>
+          <article class="ab-role">
+            <div class="ab-role-side">
+              <span class="ab-when">2026 – 2028</span>
+            </div>
+            <div class="ab-role-main">
+              <h3>MSc International Land and Water Management</h3>
+              <p class="ab-org">Wageningen University &amp; Research · Sustainable Land Management</p>
+              <details class="ab-more">
+                <summary><span class="ab-key">Focus: how land and water interventions can respond to <mark>agricultural climate risk</mark>, and why they succeed or stall on the ground.</span> <span class="ab-plus" aria-label="Show 4 course projects">+4</span></summary>
+                <p class="ab-note">Course projects</p>
+                <ol class="ab-points">
+                  <li>Calculated crop water requirements and irrigation schedules for the irrigation scheme in Tadla, Morocco, using the FAO-56 Penman–Monteith method, and evaluated drip irrigation through an integrated socio-technical analysis.</li>
+                  <li>Clustered DEM-derived soil erosion factors to identify intervention zones in Hadocha, Ethiopia, and assessed suitable interventions with multi-criteria analysis (MCA).</li>
+                  <li>Analyzed peatland subsidence and water-level conflicts in Zegveld, Netherlands, and critically appraised commensuration as a method for integrating competing values.</li>
+                  <li>Analyzed negotiation and cooperation in ecological management in Markermeer, Netherlands through serious game.</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+          <article class="ab-role">
+            <div class="ab-role-side">
+              <span class="ab-when">2024</span>
+            </div>
+            <div class="ab-role-main">
+              <h3>Erasmus Exchange</h3>
+              <p class="ab-org">Eötvös Loránd University · Budapest</p>
+              <details class="ab-more">
+                <summary><span class="ab-key">Earned <mark>Excellent (5/5)</mark> in 4 English seminar courses.</span> <span class="ab-plus" aria-label="Show 4 courses">+4</span></summary>
+                <p class="ab-note">Courses taken in Budapest</p>
+                <ol class="ab-points">
+                  <li>Crisis and Territorial Resilience</li>
+                  <li>Political Geography and Borders</li>
+                  <li>Analysis of Drone Images</li>
+                  <li>Geography of the Information Society</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+          <article class="ab-role">
+            <div class="ab-role-side">
+              <span class="ab-when">2021 – 2025</span>
+            </div>
+            <div class="ab-role-main">
+              <h3>BSc Geography</h3>
+              <p class="ab-org">National Taiwan University</p>
+              <div class="ab-awards">
+                <span class="ab-award">Bachelor Thesis Award · A+ Defense</span>
+                <span class="ab-award">Dean's List</span>
+              </div>
+              <details class="ab-more">
+                <summary><span class="ab-key">Training in <mark>spatial decision support (GIS)</mark>, ESG and sustainability governance, human–nature relationships, and climate change risk analysis.</span> <span class="ab-plus" aria-label="Show 2 more">+2</span></summary>
+                <ol class="ab-points">
+                  <li>Led a 25-member team to design interactive geography exhibits for NTU Azalea Festival (杜鵑花節), introducing courses and career paths to prospective students.</li>
+                  <li>Project Lead, Touching Taiwan Youth Program (感動地圖計畫): 12-day fieldwork across Hualien and Taitung on community-based sustainability and local farming.</li>
+                </ol>
+              </details>
+            </div>
+          </article>
+        </section>
+
+        <section class="ab-sec ab-grid">
+          <div>
+            <h2>Presentations</h2>
+            <ul class="ab-list">
+              <li><span class="ab-when">Jun 2026</span>Workshop, The University of Tokyo</li>
+              <li><span class="ab-when">Oct 2025</span>Global Land Programme Asia Conference</li>
+              <li><span class="ab-when">Jan 2025</span>East Asian Regional Conference in Alternative Geography</li>
+            </ul>
+          </div>
+          <div>
+            <h2>Awards</h2>
+            <ul class="ab-list">
+              <li><span class="ab-when">2025</span>Bachelor Thesis Award</li>
+              <li><span class="ab-when">2025</span>Finalist, Taipei Code Festival Hackathon</li>
+              <li><span class="ab-when">2022</span>Touching Taiwan Youth Program (感動地圖計畫), Ministry of Education</li>
+              <li><span class="ab-when">2020</span>Cathay Excellence Scholarship, Co-founder of Z-Planet</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="ab-sec ab-grid">
+          <div>
+            <h2>Skills</h2>
+            <ul class="ab-list ab-plain">
+              <li><b>Spatial &amp; Data</b>R · Python · ArcGIS · QGIS · Spatial-Temporal Analysis</li>
+              <li><b>Research Methods</b>Survey Design · Interviews · Focus Groups · Policy Analysis</li>
+              <li><b>Communication</b>Academic Writing · Conference &amp; Policy Presentations · Facilitation</li>
+              <li><b>Languages</b>Mandarin, Taiwanese, Hakka (Native) · English (Fluent) · French, Polish (Beginner)</li>
+            </ul>
+          </div>
+          <div>
+            <h2>Beyond Work</h2>
+            <ul class="ab-list ab-plain">
+              <li><b>Sports</b>Bilballers (Football) · WAF (Ultimate Frisbee) at Wageningen<br>Department Teams at NTU: Basketball · Badminton · Table Tennis</li>
+              <li><b>Community</b>Event Lead, NTU Azalea Festival Geography Exhibits (25-member team)<br>Facilitator, NTU Design Your Life</li>
+            </ul>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p><a href="index.html">Back to home</a></p>
+        <p class="footer-center"><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International (CC BY 4.0)</a></p>
+      </footer>
+    </div>
+  </body>
+</html>

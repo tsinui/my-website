@@ -1,5 +1,19 @@
 [
   {
+    "slug": "jason-mongolia-forest",
+    "title": "之後再帶我去看下一片森林吧",
+    "titleZh": "",
+    "date": "2026-11-05",
+    "tags": [
+      "Reflect"
+    ],
+    "image": "../images/mongolia-forest-jason.jpg",
+    "imageAlt": "在蒙古森林中仰望樹木的傑森",
+    "description": "在森林裡面看到神木的時候總覺得自己很渺小，會體悟到歷史中的洪流感。",
+    "excerpt": "在森林裡面看到神木的時候總覺得自己很渺小，會體悟到歷史中的洪流感。",
+    "imagePosition": "center 32%"
+  },
+  {
     "slug": "next-summit",
     "title": "下一座山頭",
     "titleZh": "",
@@ -79,8 +93,21 @@
     ],
     "image": "../images/practice-1.JPG",
     "imageAlt": "離人群與土地越來越遠",
-    "description": "我以為自己適合做研究，直到我發現自己離人群與土地越來越遠",
+    "description": "我時常感覺自己不是在回應那些發展的匱乏與不公，而是在不斷雕琢自己的語言、自己的成果。",
     "externalUrl": "https://citipedia.substack.com/p/001",
-    "excerpt": "理解發生，不等於真正靠近"
+    "excerpt": "我時常感覺自己不是在回應那些發展的匱乏與不公，而是在不斷雕琢自己的語言、自己的成果。"
+  },
+  {
+    "slug": "knowledge-workflow",
+    "title": "知識與專案 Workflow 分享",
+    "titleZh": "",
+    "date": "2026-07-29",
+    "tags": [
+      "Public Comment"
+    ],
+    "image": "../images/workflow/mindmap-geomorphology.jpg",
+    "imageAlt": "手繪心智圖：地形學期末考",
+    "description": "從讀論文、做筆記到管理專案：Zotero、NotebookLM、Heptabase／Obsidian 與 Notion 的工作流程分享。",
+    "excerpt": "從讀論文、做筆記到管理專案的工作流程分享。"
   }
 ]

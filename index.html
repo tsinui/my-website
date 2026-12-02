@@ -3,106 +3,143 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Sinasera by Herman</title>
-    <meta name="description" content="The Sinasera by Herman — Reading the land. Reading the game." />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="alternate" type="application/rss+xml" title="The Sinasera" href="/feed.xml" />
+    <title>Sinasera by Herman</title>
+    <meta name="description" content="Herman Ho — MSc International Land & Water Management at Wageningen University. GIS, agricultural climate risk, land & water governance, and sports analytics." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700&family=Roboto+Condensed:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=h15" />
+    <link rel="alternate" type="application/rss+xml" title="Sinasera" href="/feed.xml" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5/dist/maplibre-gl.css" />
+    <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5/dist/maplibre-gl.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
-    <script defer src="script.js"></script>
-    <script defer src="world-map.js"></script>
+    <script defer src="script.js?v=h15"></script>
+      <link rel="stylesheet" href="masthead.css?v=6" />
+    <script defer src="masthead.js?v=6"></script>
   </head>
-  <body class="home-page">
+  <body class="home-page home-ed">
 
-    <div class="site-hero" id="hero">
-      <img class="site-hero-img" src="images/banner.jpeg" alt="" aria-hidden="true" fetchpriority="high" />
-      <div class="site-hero-overlay"></div>
-      <div class="site-hero-shade" aria-hidden="true"></div>
-
-      <nav class="hero-nav" aria-label="Primary">
-        <a href="articles/index.html">Writing</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="map.html">Map</a>
-        <a href="#about">About</a>
-      </nav>
-
-      <button class="nav-toggle hero-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="nav-drawer">
-        <span></span><span></span><span></span>
-      </button>
-
-      <div class="hero-masthead">
-        <h1 class="hero-brand" aria-label="The Sinasera">The Sinasera</h1>
-        <p class="hero-tagline">Reading the land. Reading the game.</p>
-        <!-- 暫時的預約按鈕（Google 日曆預約）：不需要時，刪掉從這裡到 end 的整段 -->
-        <div class="hero-book-wrap">
-          <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet" />
-          <script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
-          <script>
-            (function () {
-              var target = document.currentScript;
-              window.addEventListener("load", function () {
-                calendar.schedulingButton.load({
-                  url: "https://calendar.google.com/calendar/appointments/AcZssZ0oCu40POqwGUMUz94fTjvfkJdyfQg1u8xxkro=?gv=true",
-                  color: "#FFCD00",
-                  label: "Book a time with Herman",
-                  target,
+    <header class="ed-mast" id="hero">
+      <div class="ed-mast-top">
+        <a class="ed-logo" href="index.html" aria-label="Sinasera home"><span>Sinasera</span></a>
+        <span class="ed-motto">環境 × 運動 × 自我成長</span>
+        <div class="ed-mast-actions">
+          <!-- 預約按鈕（Google 日曆預約） -->
+          <div class="hero-book-wrap">
+            <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet" />
+            <script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
+            <script>
+              (function () {
+                var target = document.currentScript;
+                window.addEventListener("load", function () {
+                  calendar.schedulingButton.load({
+                    url: "https://calendar.google.com/calendar/appointments/AcZssZ0oCu40POqwGUMUz94fTjvfkJdyfQg1u8xxkro=?gv=true",
+                    color: "#FFCD00",
+                    label: "Time Booking",
+                    target,
+                  });
                 });
-              });
-            })();
-          </script>
+              })();
+            </script>
+          </div>
+          <div class="ed-social" aria-label="Social links"></div>
         </div>
-        <!-- end Google 日曆預約 -->
+        <button class="nav-toggle ed-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="nav-drawer">
+          <span></span><span></span><span></span>
+        </button>
       </div>
+      <nav class="ed-nav" aria-label="Primary">
+        <a href="portfolio.html">Projects</a>
+        <a href="articles/index.html">Writing</a>
+        <a href="map.html">Research Map</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
 
-      <p class="hero-caption">Outskirts of Ulaanbaatar, Mongolia</p>
+    <section class="ed-hero">
+      <figure class="ed-hero-fig">
+        <img src="images/banner.jpeg" alt="Ger districts on the outskirts of Ulaanbaatar, Mongolia" fetchpriority="high" />
+        <figcaption class="ed-hero-copy">
+          <p class="ed-hero-kicker">Herman Ho · Where Land Meets Water</p>
+          <h1 class="ed-hero-title">駐足於土地與水的交界<br>環境與發展的故事裡</h1>
+        </figcaption>
+        <span class="ed-hero-place">Outskirts of Ulaanbaatar, Mongolia</span>
+      </figure>
+    </section>
 
-      <a class="hero-scroll" href="#writing" aria-label="Scroll to stories">
-        <span>Scroll</span>
-        <i aria-hidden="true"></i>
-      </a>
-    </div>
+    <section class="ed-latest" aria-label="Latest">
+      <div class="ed-latest-row" data-ed-latest></div>
+    </section>
 
     <div class="nav-backdrop" id="nav-backdrop"></div>
     <nav class="nav-drawer" id="nav-drawer" aria-label="Primary">
+      <a href="portfolio.html">Projects</a>
       <a href="articles/index.html">Writing</a>
-      <a href="portfolio.html">Portfolio</a>
       <a href="map.html">Map</a>
-      <a href="#about">About</a>
+      <a href="about.html">About</a>
     </nav>
 
-<main class="home-content">
-      <div class="home-articles reveal" id="writing" data-articles-root="articles"></div>
-
-      <section class="world-map-section reveal" id="map">
-        <div class="map-page-head">
+    <!-- Act 2: Connecting Knowledge into Tools -->
+    <section class="home-chapter home-chapter-builds" id="builds">
+      <div class="home-chapter-inner reveal">
+        <div class="home-sec-head">
           <div>
-            <p class="stories-section-label">Around the world</p>
+            <h2 class="home-sec-title">Connecting Knowledge into Tools</h2>
           </div>
-          <div class="map-layers" role="group" aria-label="Map layers">
-            <button type="button" data-layer="visited" aria-pressed="true">Visited</button>
-            <button type="button" data-layer="read" aria-pressed="false">Reading</button>
+          <a class="home-sec-more" href="portfolio.html">All projects →</a>
+        </div>
+        <div class="home-builds-spread" data-home-builds></div>
+      </div>
+    </section>
+
+    <!-- Research Map：首頁獨立一章 -->
+    <section class="home-chapter home-chapter-atlas" id="atlas">
+      <div class="home-chapter-inner reveal">
+        <div class="home-sec-head">
+          <div>
+            <h2 class="home-sec-title">Research Map</h2>
+          </div>
+          <a class="home-sec-more" href="map.html">Open the map →</a>
+        </div>
+        <div class="tour" data-tour>
+          <div class="tour-map" data-tour-map></div>
+          <article class="tour-card" data-tour-card aria-live="polite"></article>
+          <div class="tour-bar">
+            <button type="button" class="tour-btn" data-tour-prev aria-label="Previous story">‹</button>
+            <div class="tour-steps" data-tour-steps></div>
+            <button type="button" class="tour-btn" data-tour-next aria-label="Next story">›</button>
+            <button type="button" class="tour-btn tour-play" data-tour-play aria-label="Pause">❚❚</button>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="map-page-layout">
-          <div class="world-map-frame">
-            <div class="world-map-canvas" data-map="full" data-variant="home"></div>
-            <div class="map-tooltip" role="status" hidden></div>
-            <p class="map-wheel-hint" hidden>Hold ⌘ or Ctrl and scroll to zoom</p>
-            <div class="map-zoom-controls">
-              <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
-              <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
-              <button type="button" data-zoom="reset" aria-label="Reset view">ALL</button>
-            </div>
+    <!-- Act 3: Stories & Reflections（左：可滑動照片圖卡 / 右：條列式文章清單，結構對齊上一段） -->
+    <section class="home-chapter home-chapter-writing" id="writing">
+      <div class="home-chapter-inner reveal">
+        <div class="home-sec-head">
+          <div>
+            <h2 class="home-sec-title">Stories &amp; Reflections</h2>
           </div>
-          <aside class="map-panel" id="map-panel" aria-live="polite"></aside>
+          <a class="home-sec-more" href="articles/index.html">All articles →</a>
         </div>
-      </section>
+        <div class="home-articles" data-articles-root="articles"></div>
+      </div>
+    </section>
 
-      <aside class="home-footer-bar" id="about">
-        <p class="footer-bar-about">Geographer by training. Sport Analyst by passion.</p>
-      </aside>
-    </main>
+    <!-- Act 4: Get to Know More About Herman（兩張 4:5 IG 圖卡：桌機並排、手機左右滑） -->
+    <section class="home-chapter home-chapter-about" id="about">
+      <div class="home-chapter-inner reveal">
+        <div class="home-sec-head">
+          <div>
+            <h2 class="home-sec-title">Get to Know More About Herman</h2>
+          </div>
+          <a class="home-sec-more" href="about.html">About me →</a>
+        </div>
+
+        <div data-about-cards></div>
+      </div>
+    </section>
 
     <footer class="site-footer">
       <p>Herman · Sinasera</p>

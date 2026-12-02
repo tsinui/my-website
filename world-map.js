@@ -1,4 +1,4 @@
-/* The Sinasera — 互動世界地圖（首頁 + map.html 共用）
+/* My Sinasera — 互動世界地圖（首頁 + map.html 共用）
  * 資料：map-data/places.json（去過的地方）、map-data/readings.json（讀過的東西）
  */
 (() => {
