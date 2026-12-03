@@ -6450,3 +6450,7 @@ html, body { background: #fff; }
 @media (max-width: 800px) {
   .rc-viewport, .about-page .rc-viewport { padding: 6px 7% 18px; scroll-padding: 0 7%; }
 }
+
+/* About：每段內容的字小一級 */
+.ab-key { font-size: 0.92rem !important; line-height: 1.7 !important; }
+.ab-points li { font-size: 0.86rem; line-height: 1.65; }
