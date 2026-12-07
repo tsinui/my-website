@@ -413,13 +413,12 @@ function initDeck() {
 }
 
 // ── 所有分類標籤都變成有底色的小標籤；同一個分類永遠同一個顏色 ──
-const CHIP_COLORS = {
-  "reflect": "#00828E", "feature story": "#FFCD00", "public comment": "#d95f2e",
-  "sports analytics": "#c9741b", "dashboard": "#c9741b",
-  "land & systems": "#2f7d4f", "land & water": "#2f7d4f", "story map": "#2f7d4f", "agricultural climate risk": "#2f7d4f",
-  "ai supply chain": "#6b4fbf", "early prototype": "#6b4fbf", "interactive cards": "#d95f2e",
+// 研究地圖以外，所有分類標籤都用同一個橘色；Feature Story 用黃色凸顯
+const CHIP_ORANGE = "#d95f2e";
+const CHIP_COLORS = { "feature story": "#FFCD00" };
+// 研究地圖導覽卡片裡的主題，沿用地圖本身的顏色
+const MAP_THEME_COLORS = {
   "food security": "#c98a12", "land degradation": "#cf3f32", "crops & irrigation": "#8a4fbf", "water systems": "#2b8fd0", "energy transition": "#d6338a",
-  "archive": "#8a8a86", "internship": "#d95f2e", "research": "#00828E", "policy": "#2f7d4f", "teaching": "#6b4fbf", "msc": "#00828E", "exchange": "#c9741b", "bsc": "#2b8fd0", "talk": "#b5487a",
 };
 const CHIP_SEL = ".ed-item-label, .hb-more-label, .pf-compact-label, .home-story-tag, .story-card-tag, .tour-meta span, .pf-note-tag, .tl-tags .tag, .hb-badge, .pf-angle-pill, .pf-hero-badge, .ab-kind";
 function colorizeChips() {
@@ -427,7 +426,7 @@ function colorizeChips() {
     document.querySelectorAll(CHIP_SEL).forEach((el) => {
       if (el.dataset.chip) return;
       const key = el.textContent.trim().toLowerCase().replace(/^featured · /, "");
-      const c = CHIP_COLORS[key] || "#00828E";
+      const c = el.closest(".tour") ? (MAP_THEME_COLORS[key] || CHIP_ORANGE) : (CHIP_COLORS[key] || CHIP_ORANGE);
       el.dataset.chip = "1";
       el.classList.add("chip");
       el.style.setProperty("--chip", c);
@@ -1146,8 +1145,8 @@ function renderHome(container, articles, root) {
       return `
       <a class="home-story-row${idx === 0 ? " is-active" : ""}${isFeature ? " is-feature-row" : ""}" href="${href}"${target} data-ws-row="${idx}">
         <div class="home-story-meta">
-          ${isFeature ? '<span class="home-story-feat">Feature Story</span>' : ""}
           <time datetime="${a.date}">${a.date}</time>
+          ${isFeature ? '<span class="home-story-feat">Feature Story</span>' : ""}
           ${tag ? `<span class="home-story-tag">${tag}</span>` : ""}
         </div>
         <div class="home-story-main">

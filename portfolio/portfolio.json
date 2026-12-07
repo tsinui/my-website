@@ -47,8 +47,8 @@
         }
       ],
       "embed": {
-        "src": "https://tsinui.github.io/taiwan-crop/risk_cards.html?embed=1&y0=2041&y1=2060&ssp=ssp585&rule=full",
-        "title": "臺灣稻作氣候風險分析 互動圖卡",
+        "src": "https://tsinui.github.io/taiwan-crop/risk_cards.html?embed=1&theme=light&y0=2041&y1=2060&ssp=ssp585&rule=full",
+        "title": "臺灣稻作氣候風險分析",
         "height": 700,
         "maxWidth": 560,
         "hint": "Swipe or tap directly inside the interactive cards above"

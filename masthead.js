@@ -72,7 +72,18 @@ function myDrawer() {
   document.addEventListener("keydown", (e) => e.key === "Escape" && set(false));
 }
 
+// 導覽列：墨藍色全寬橫條，選項中文為主、英文小字
+const NAV_ZH = { "portfolio.html": "作品", "articles/index.html": "寫作", "map.html": "研究地圖", "about.html": "關於我" };
+function myNavStyle() {
+  document.body.dataset.nav = "b3";
+  document.querySelectorAll(".ed-mast .ed-nav a").forEach((a) => {
+    const key = Object.keys(NAV_ZH).find((k) => a.getAttribute("href").endsWith(k));
+    if (key && !a.querySelector("b")) a.innerHTML = `<b>${NAV_ZH[key]}</b><small>${a.textContent}</small>`;
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  myNavStyle();
   myFooter();
   myDrawer();
   document.querySelectorAll(".ed-mast .ed-social").forEach((box) => {
